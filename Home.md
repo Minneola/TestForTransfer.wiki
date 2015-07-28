@@ -1,8 +1,10 @@
-Welcome to the TestForTransfer wiki!
+# **Welcome to the TestForTransfer wiki!**
+--
+Do you have a question? See if it's answered in the [FAQ](https://github.com/Minneola/TestForTransfer/wiki/Frequently-asked-questions)!
 
-```php
-<?php
-
-exit(0);
-
-```
+## Quick Navigation
+| **Setup Guide** | **Technical Documentation** |
+| ------------- | ------------- |
+| |  |
+| [Setup Guide](https://github.com/Minneola/TestForTransfer/wiki) | [The Documentation](https://github.com/Minneola/TestForTransfer/wiki) |
+| Test | Foo |
